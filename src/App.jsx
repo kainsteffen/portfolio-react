@@ -7,6 +7,8 @@ import HomePage from "./components/HomePage/HomePage";
 import AboutPage from "./components/AboutPage/AboutPage";
 import "./App.scss";
 import ProjectPage from "./components/ProjectPages/ProjectPage";
+import StockifyPrivacyPage from "./components/StockifyLegal/StockifyPrivacyPage";
+import StockifyTermsPage from "./components/StockifyLegal/StockifyTermsPage";
 
 class App extends Component {
   render() {
@@ -27,6 +29,8 @@ class App extends Component {
                   <Route path="/projects/:id">
                     <ProjectPage />
                   </Route>
+                  <Route path="/stockify/privacy" component={StockifyPrivacyPage} />
+                  <Route path="/stockify/terms" component={StockifyTermsPage} />
                 </Switch>
               </section>
             </CSSTransition>
