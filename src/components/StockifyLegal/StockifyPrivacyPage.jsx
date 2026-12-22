@@ -5,7 +5,7 @@ const Container = styled.main`
   max-width: 780px;
   margin: 0 auto;
   padding: 64px 24px 96px;
-  color: #e6e6e6;
+  color: #222222;
   line-height: 1.7;
   font-family: inherit;
 `;
@@ -13,12 +13,12 @@ const Container = styled.main`
 const Title = styled.h1`
   font-size: 2rem;
   margin-bottom: 8px;
-  color: #ffffff;
+  color: #111111;
 `;
 
 const Updated = styled.p`
   font-size: 0.9rem;
-  color: #9e9e9e;
+  color: #666666;
   margin-bottom: 32px;
 `;
 
@@ -26,7 +26,7 @@ const SectionTitle = styled.h2`
   font-size: 1.25rem;
   margin-top: 28px;
   margin-bottom: 10px;
-  color: #ffffff;
+  color: #111111;
 `;
 
 const Paragraph = styled.p`
